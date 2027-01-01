@@ -1,0 +1,38 @@
+[
+  {
+    "authors": "John Watrous",
+    "title": "The Theory of Quantum Information",
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf",
+    "contribution": "The author’s 2018 prepublication draft, section 3.1 and Theorem 3.4, develops state discrimination by trace distance. This gives the last step of the lower bound once the adaptive experiment has been purified."
+  },
+  {
+    "authors": "Anthony J. Brady, Yu-Xin Wang, Victor V. Albert, Alexey V. Gorshkov and Quntao Zhuang",
+    "title": "Correlated Noise Estimation with Quantum Sensor Networks",
+    "url": "https://doi.org/10.1103/sl32-jn82",
+    "contribution": "Physical Review Letters 136, 080803 (2026) studies sensitivity to correlated weak noise, including collective spin dephasing. Its rank-one example motivates the known-profile GHZ comparison. Our question is a finite-error null test and search among unknown orthogonal directions, including unrestricted coherent processing between independent draws."
+  },
+  {
+    "authors": "Alireza Seif, Mohammad Hafezi and Yi-Kai Liu",
+    "title": "Compressed Sensing Measurement of Long-Range Correlated Noise",
+    "url": "https://arxiv.org/abs/2105.12589",
+    "contribution": "Random GHZ measurements probe correlations sparse in pairs of sites. A single Walsh mode instead gives a dense rank-one covariance, with a finite menu of possible directions."
+  },
+  {
+    "authors": "Oded Regev and Liron Schiff",
+    "title": "Impossibility of a Quantum Speed-up with a Faulty Oracle",
+    "url": "https://arxiv.org/abs/1202.1027",
+    "contribution": "Their noisy search lower bound tracks progress against a no-target case. Here the field acts on every address, and the response bound comes from summing squared spatial generators on the null path."
+  },
+  {
+    "authors": "Ruge Lin",
+    "title": "When does feedback help a qubit find a fluctuating line?",
+    "url": "https://github.com/GoGoKo699/Quantum-Noise-Line-Search/blob/6603dee0d76feaf6b6e6292bc95d3865c641a005/README.md",
+    "contribution": "A temporal frequency search retains one noisy bit per shot. In this array the entire one-flip space is available to the readout. The receiver can recover a complete spatial label in a successful snapshot."
+  },
+  {
+    "authors": "Ruge Lin",
+    "title": "Single-qubit noise sensing",
+    "url": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/5633fcaf2bc465be12f50b3fd422bd5c50476911/README.md",
+    "contribution": "Weak jump sensing studies an orthogonal outcome on one qubit with classical memory. Here a multidimensional subspace invisible under the null also stores the unknown profile."
+  }
+]
